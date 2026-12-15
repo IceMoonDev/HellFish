@@ -8,6 +8,7 @@ public class FishAI2D : MonoBehaviour
     [SerializeField] private float wanderRadius = 8f;
     [SerializeField] private float minWaitTime = 0.5f;
     [SerializeField] private float maxWaitTime = 2.5f;
+    [SerializeField] private float rotationOffset = -90f;
 
     [Header("Visuel")]
     [SerializeField] private float rotationSpeed = 6f;
@@ -68,7 +69,7 @@ public class FishAI2D : MonoBehaviour
         Vector2 velocity = agent.velocity;
         if (velocity.sqrMagnitude < 0.05f) return;
 
-        float targetAngle = Mathf.Atan2(velocity.y, velocity.x) * Mathf.Rad2Deg;
+        float targetAngle = Mathf.Atan2(velocity.y, velocity.x) * Mathf.Rad2Deg + rotationOffset;
         float smoothAngle = Mathf.LerpAngle(transform.eulerAngles.z, targetAngle, rotationSpeed * Time.deltaTime);
         transform.rotation = Quaternion.Euler(0f, 0f, smoothAngle);
 
