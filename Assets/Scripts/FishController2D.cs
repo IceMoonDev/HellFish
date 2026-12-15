@@ -12,6 +12,7 @@ public class FishController2D : MonoBehaviour
     [SerializeField] private float swimForce = 20f;
     [SerializeField] private float maxSpeed = 7f;
     [SerializeField] private float rotationSpeed = 8f;
+    [SerializeField] private float rotationOffset = -90f;
 
     [Header("Coup de nageoire (Boost)")]
     [SerializeField] private float boostImpulse = 8f;
@@ -64,7 +65,7 @@ public class FishController2D : MonoBehaviour
             rb.AddForce(moveInput.normalized * swimForce, ForceMode2D.Force);
 
             // 2. Rotation fluide vers la direction de nage
-            float targetAngle = Mathf.Atan2(moveInput.y, moveInput.x) * Mathf.Rad2Deg;
+            float targetAngle = Mathf.Atan2(moveInput.y, moveInput.x) * Mathf.Rad2Deg + rotationOffset;
             float smoothAngle = Mathf.LerpAngle(rb.rotation, targetAngle, rotationSpeed * Time.fixedDeltaTime);
             rb.MoveRotation(smoothAngle);
 
