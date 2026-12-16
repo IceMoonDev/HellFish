@@ -2,27 +2,36 @@ using UnityEngine;
 
 public class EdibleFish : MonoBehaviour
 {
-    [Header("Récompense")]
+    [Header("Récompenses")]
     [SerializeField] private int bloodValue = 10;
+    [SerializeField] private float timeBonus = 2f;
 
     [Header("Effet visuel (Optionnel)")]
     [SerializeField] private GameObject bloodVfxPrefab;
+    [SerializeField] private float vfxDuration = 0.5f;
 
     private bool isEaten;
 
-    public int Consume()
+    public bool TryConsume(out int blood, out float time)
     {
-        if (isEaten) return 0;
+        if (isEaten)
+        {
+            blood = 0;
+            time = 0f;
+            return false;
+        }
+
         isEaten = true;
 
         if (bloodVfxPrefab != null)
         {
             GameObject vfx = Instantiate(bloodVfxPrefab, transform.position, Quaternion.identity);
-            Destroy(vfx, 0.5f); // Remplace 0.5f par la durée réelle de ton clip .anim
+            Destroy(vfx, vfxDuration);
         }
 
-
+        blood = bloodValue;
+        time = timeBonus;
         Destroy(gameObject);
-        return bloodValue;
+        return true;
     }
 }

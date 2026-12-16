@@ -3,13 +3,19 @@ using TMPro;
 
 public class PlayerEat : MonoBehaviour
 {
-    [Header("Économie (Sang)")]
-    [SerializeField] private int currentBlood = 0;
+    [Header("Références")]
+    [SerializeField] private RunTimer runTimer;
 
-    [Header("UI")]
+    [Header("UI en jeu")]
     [SerializeField] private TMP_Text bloodText;
 
-    public int CurrentBlood => currentBlood;
+    public int RunBlood { get; private set; }
+
+    private void Awake()
+    {
+        if (runTimer == null)
+            runTimer = GetComponent<RunTimer>();
+    }
 
     private void Start()
     {
@@ -18,33 +24,19 @@ public class PlayerEat : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.TryGetComponent(out EdibleFish fish))
+        if (other.TryGetComponent(out EdibleFish fish) && fish.TryConsume(out int gainedBlood, out float gainedTime))
         {
-            int gained = fish.Consume();
-            if (gained > 0)
-            {
-                AddBlood(gained);
-            }
+            RunBlood += gainedBlood;
+            UpdateUI();
+
+            if (runTimer != null && gainedTime > 0f)
+                runTimer.AddTime(gainedTime);
         }
-    }
-
-    public void AddBlood(int amount)
-    {
-        currentBlood += amount;
-        UpdateUI();
-    }
-
-    public bool SpendBlood(int cost)
-    {
-        if (currentBlood < cost) return false;
-        currentBlood -= cost;
-        UpdateUI();
-        return true;
     }
 
     private void UpdateUI()
     {
         if (bloodText != null)
-            bloodText.text = currentBlood.ToString();
+            bloodText.text = RunBlood.ToString();
     }
 }
