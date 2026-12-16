@@ -32,6 +32,10 @@ PrefabInstance:
       propertyPath: bloodValue
       value: 30
       objectReference: {fileID: 0}
+    - target: {fileID: 5815207242338315561, guid: 0e1f0177672846740b4b5669e1ae21bd, type: 3}
+      propertyPath: bloodVfxPrefab
+      value: 
+      objectReference: {fileID: 3898574464560911321, guid: 5661aa72881e2d1469a4c5d78b0bc83c, type: 3}
     - target: {fileID: 8351459304233445099, guid: 0e1f0177672846740b4b5669e1ae21bd, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.1

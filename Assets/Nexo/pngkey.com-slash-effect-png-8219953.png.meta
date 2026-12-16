@@ -1,0 +1,858 @@
+fileFormatVersion: 2
+guid: ad9d61ee2850b1246a0485bfb36b0f02
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4737568094357179052
+    second: pngkey.com-slash-effect-png-8219953_0
+  - first:
+      213: -4319349207834224348
+    second: pngkey.com-slash-effect-png-8219953_1
+  - first:
+      213: 5844036449938383429
+    second: pngkey.com-slash-effect-png-8219953_2
+  - first:
+      213: 8349965529014961183
+    second: pngkey.com-slash-effect-png-8219953_3
+  - first:
+      213: 7142920764412364386
+    second: pngkey.com-slash-effect-png-8219953_4
+  - first:
+      213: 3349187383371129131
+    second: pngkey.com-slash-effect-png-8219953_5
+  - first:
+      213: -7197151579850638016
+    second: pngkey.com-slash-effect-png-8219953_6
+  - first:
+      213: 6339847237366706490
+    second: pngkey.com-slash-effect-png-8219953_7
+  - first:
+      213: 3464595247210796998
+    second: pngkey.com-slash-effect-png-8219953_8
+  - first:
+      213: 5010417438948120943
+    second: pngkey.com-slash-effect-png-8219953_9
+  - first:
+      213: 4627296396916128457
+    second: pngkey.com-slash-effect-png-8219953_10
+  - first:
+      213: 7481063952174745904
+    second: pngkey.com-slash-effect-png-8219953_11
+  - first:
+      213: -2380935587965857437
+    second: pngkey.com-slash-effect-png-8219953_12
+  - first:
+      213: -6670531552896736162
+    second: pngkey.com-slash-effect-png-8219953_13
+  - first:
+      213: -1274830664775770101
+    second: pngkey.com-slash-effect-png-8219953_14
+  - first:
+      213: -6337730788411417247
+    second: pngkey.com-slash-effect-png-8219953_15
+  - first:
+      213: -427884464239544936
+    second: pngkey.com-slash-effect-png-8219953_16
+  - first:
+      213: 5638047919866391656
+    second: pngkey.com-slash-effect-png-8219953_17
+  - first:
+      213: -5041807779158368251
+    second: pngkey.com-slash-effect-png-8219953_18
+  - first:
+      213: 3840833480427807583
+    second: pngkey.com-slash-effect-png-8219953_19
+  - first:
+      213: 6794591745344611429
+    second: pngkey.com-slash-effect-png-8219953_20
+  - first:
+      213: -458380515862479457
+    second: pngkey.com-slash-effect-png-8219953_21
+  - first:
+      213: -4768265085774587362
+    second: pngkey.com-slash-effect-png-8219953_22
+  - first:
+      213: 4933190905838796696
+    second: pngkey.com-slash-effect-png-8219953_23
+  - first:
+      213: -3937241690112932147
+    second: pngkey.com-slash-effect-png-8219953_24
+  - first:
+      213: -3634585317193188005
+    second: pngkey.com-slash-effect-png-8219953_25
+  - first:
+      213: -8894359344559390097
+    second: pngkey.com-slash-effect-png-8219953_26
+  - first:
+      213: 2104237988771453056
+    second: pngkey.com-slash-effect-png-8219953_27
+  - first:
+      213: 2966862148639803036
+    second: pngkey.com-slash-effect-png-8219953_28
+  - first:
+      213: 7632537528264260266
+    second: pngkey.com-slash-effect-png-8219953_29
+  - first:
+      213: -6375749465964482251
+    second: pngkey.com-slash-effect-png-8219953_30
+  - first:
+      213: 2509442409951846083
+    second: pngkey.com-slash-effect-png-8219953_31
+  - first:
+      213: -6128641403841429943
+    second: pngkey.com-slash-effect-png-8219953_32
+  - first:
+      213: 8766885176060741031
+    second: pngkey.com-slash-effect-png-8219953_33
+  - first:
+      213: -3934013796715476625
+    second: pngkey.com-slash-effect-png-8219953_34
+  - first:
+      213: -7679428475272152762
+    second: pngkey.com-slash-effect-png-8219953_35
+  - first:
+      213: -597766389725840924
+    second: pngkey.com-slash-effect-png-8219953_36
+  - first:
+      213: -4985713407315216984
+    second: pngkey.com-slash-effect-png-8219953_37
+  - first:
+      213: -731059764339883173
+    second: pngkey.com-slash-effect-png-8219953_38
+  - first:
+      213: 7849788077858570994
+    second: pngkey.com-slash-effect-png-8219953_39
+  - first:
+      213: -7441871215983517496
+    second: pngkey.com-slash-effect-png-8219953_40
+  - first:
+      213: -5723237399319551318
+    second: pngkey.com-slash-effect-png-8219953_41
+  - first:
+      213: -261736166279347000
+    second: pngkey.com-slash-effect-png-8219953_42
+  - first:
+      213: 277858978039224329
+    second: pngkey.com-slash-effect-png-8219953_43
+  - first:
+      213: -4754825262678140781
+    second: pngkey.com-slash-effect-png-8219953_44
+  - first:
+      213: 1355288869624364746
+    second: pngkey.com-slash-effect-png-8219953_45
+  - first:
+      213: 5280668258897560632
+    second: pngkey.com-slash-effect-png-8219953_46
+  - first:
+      213: 4014929147282436880
+    second: pngkey.com-slash-effect-png-8219953_47
+  - first:
+      213: -7135674500722332046
+    second: pngkey.com-slash-effect-png-8219953_48
+  - first:
+      213: 2687275571392350058
+    second: pngkey.com-slash-effect-png-8219953_49
+  - first:
+      213: 8090995162765945798
+    second: pngkey.com-slash-effect-png-8219953_50
+  - first:
+      213: -965384674753814089
+    second: pngkey.com-slash-effect-png-8219953_51
+  - first:
+      213: 6531442858306291591
+    second: pngkey.com-slash-effect-png-8219953_52
+  - first:
+      213: -5170559822816216799
+    second: pngkey.com-slash-effect-png-8219953_53
+  - first:
+      213: 6610783437769394324
+    second: pngkey.com-slash-effect-png-8219953_54
+  - first:
+      213: 2173114825191696374
+    second: pngkey.com-slash-effect-png-8219953_55
+  - first:
+      213: 5425112383359831107
+    second: pngkey.com-slash-effect-png-8219953_56
+  - first:
+      213: -7097521906214016299
+    second: pngkey.com-slash-effect-png-8219953_57
+  - first:
+      213: 8008408070016618192
+    second: pngkey.com-slash-effect-png-8219953_58
+  - first:
+      213: 5094008050267624826
+    second: pngkey.com-slash-effect-png-8219953_59
+  - first:
+      213: 5257233445535333653
+    second: pngkey.com-slash-effect-png-8219953_60
+  - first:
+      213: -7643818080530658875
+    second: pngkey.com-slash-effect-png-8219953_61
+  - first:
+      213: 3308663768318690943
+    second: pngkey.com-slash-effect-png-8219953_62
+  - first:
+      213: -5243388705619581841
+    second: pngkey.com-slash-effect-png-8219953_63
+  - first:
+      213: 2570821328526222287
+    second: pngkey.com-slash-effect-png-8219953_64
+  - first:
+      213: 8097354243626017143
+    second: pngkey.com-slash-effect-png-8219953_65
+  - first:
+      213: -7607205461062125013
+    second: pngkey.com-slash-effect-png-8219953_66
+  - first:
+      213: 6210323661155661670
+    second: pngkey.com-slash-effect-png-8219953_67
+  - first:
+      213: 7309644558494735279
+    second: pngkey.com-slash-effect-png-8219953_68
+  - first:
+      213: -9063434078134382276
+    second: pngkey.com-slash-effect-png-8219953_69
+  - first:
+      213: -8132989347645254997
+    second: pngkey.com-slash-effect-png-8219953_70
+  - first:
+      213: -3888540863234301771
+    second: pngkey.com-slash-effect-png-8219953_71
+  - first:
+      213: 2919762072558743814
+    second: pngkey.com-slash-effect-png-8219953_72
+  - first:
+      213: -984433850959058028
+    second: pngkey.com-slash-effect-png-8219953_73
+  - first:
+      213: 619291053989097009
+    second: pngkey.com-slash-effect-png-8219953_74
+  - first:
+      213: -4949251657138136077
+    second: pngkey.com-slash-effect-png-8219953_75
+  - first:
+      213: -4580158988237584028
+    second: pngkey.com-slash-effect-png-8219953_76
+  - first:
+      213: -131909452559649545
+    second: pngkey.com-slash-effect-png-8219953_77
+  - first:
+      213: 1072332780916578346
+    second: pngkey.com-slash-effect-png-8219953_78
+  - first:
+      213: -7272687376014959590
+    second: pngkey.com-slash-effect-png-8219953_79
+  - first:
+      213: 7541442764833838908
+    second: pngkey.com-slash-effect-png-8219953_80
+  - first:
+      213: 2728878824703039025
+    second: pngkey.com-slash-effect-png-8219953_81
+  - first:
+      213: 4567931432327831964
+    second: pngkey.com-slash-effect-png-8219953_82
+  - first:
+      213: -3253517443090027815
+    second: pngkey.com-slash-effect-png-8219953_83
+  - first:
+      213: 36229705513285761
+    second: pngkey.com-slash-effect-png-8219953_84
+  - first:
+      213: 5048927198424626444
+    second: pngkey.com-slash-effect-png-8219953_85
+  - first:
+      213: -926154831948253137
+    second: pngkey.com-slash-effect-png-8219953_86
+  - first:
+      213: 455430463607351197
+    second: pngkey.com-slash-effect-png-8219953_87
+  - first:
+      213: 4602553713472673005
+    second: pngkey.com-slash-effect-png-8219953_88
+  - first:
+      213: -2936116869804302551
+    second: pngkey.com-slash-effect-png-8219953_89
+  - first:
+      213: 6830703217342490641
+    second: pngkey.com-slash-effect-png-8219953_90
+  - first:
+      213: 8316017149201189163
+    second: pngkey.com-slash-effect-png-8219953_91
+  - first:
+      213: -1199668908446483794
+    second: pngkey.com-slash-effect-png-8219953_92
+  - first:
+      213: -4469679111927537998
+    second: pngkey.com-slash-effect-png-8219953_93
+  - first:
+      213: -5677006297666850191
+    second: pngkey.com-slash-effect-png-8219953_94
+  - first:
+      213: -4483336882946963298
+    second: pngkey.com-slash-effect-png-8219953_95
+  - first:
+      213: 1038983079757759191
+    second: pngkey.com-slash-effect-png-8219953_96
+  - first:
+      213: 7545226690447184819
+    second: pngkey.com-slash-effect-png-8219953_97
+  - first:
+      213: 5321509020578400927
+    second: pngkey.com-slash-effect-png-8219953_98
+  - first:
+      213: -3252174465518619574
+    second: pngkey.com-slash-effect-png-8219953_99
+  - first:
+      213: -6454291819224535831
+    second: pngkey.com-slash-effect-png-8219953_100
+  - first:
+      213: 6177856315205951243
+    second: pngkey.com-slash-effect-png-8219953_101
+  - first:
+      213: 3176220945601866107
+    second: pngkey.com-slash-effect-png-8219953_102
+  - first:
+      213: 5270286989187624132
+    second: pngkey.com-slash-effect-png-8219953_103
+  - first:
+      213: 5550311680460322955
+    second: pngkey.com-slash-effect-png-8219953_104
+  - first:
+      213: 7329917210866421421
+    second: pngkey.com-slash-effect-png-8219953_105
+  - first:
+      213: 1701117906259867299
+    second: pngkey.com-slash-effect-png-8219953_106
+  - first:
+      213: 4382467789601300303
+    second: pngkey.com-slash-effect-png-8219953_107
+  - first:
+      213: -5585501167697321325
+    second: pngkey.com-slash-effect-png-8219953_108
+  - first:
+      213: 9167745323358806219
+    second: pngkey.com-slash-effect-png-8219953_109
+  - first:
+      213: 9039816615585495788
+    second: pngkey.com-slash-effect-png-8219953_110
+  - first:
+      213: 19289316588844246
+    second: pngkey.com-slash-effect-png-8219953_111
+  - first:
+      213: 4976889166648321728
+    second: pngkey.com-slash-effect-png-8219953_112
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pngkey.com-slash-effect-png-8219953_0
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 1560
+        width: 236
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 455bd9c3be6c04eb0800000000000000
+      internalID: -4737568094357179052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngkey.com-slash-effect-png-8219953_1
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 1558
+        width: 238
+        height: 243
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4291d26c7c69e04c0800000000000000
+      internalID: -4319349207834224348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngkey.com-slash-effect-png-8219953_2
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1045
+        width: 242
+        height: 246
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 542230d20303a1150800000000000000
+      internalID: 5844036449938383429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngkey.com-slash-effect-png-8219953_3
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 1045
+        width: 242
+        height: 245
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1481bb986901e370800000000000000
+      internalID: 8349965529014961183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngkey.com-slash-effect-png-8219953_4
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 1054
+        width: 242
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2668f852790c02360800000000000000
+      internalID: 7142920764412364386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngkey.com-slash-effect-png-8219953_5
+      rect:
+        serializedVersion: 2
+        x: 1517
+        y: 502
+        width: 307
+        height: 290
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b216e003e24ba7e20800000000000000
+      internalID: 3349187383371129131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngkey.com-slash-effect-png-8219953_6
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 55
+        width: 307
+        height: 290
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d7c5035c49e1c90800000000000000
+      internalID: -7197151579850638016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngkey.com-slash-effect-png-8219953_7
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 15
+        width: 307
+        height: 290
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a31fb71f879abf750800000000000000
+      internalID: 6339847237366706490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngkey.com-slash-effect-png-8219953_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 307
+        height: 290
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c791886507b41030800000000000000
+      internalID: 3464595247210796998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngkey.com-slash-effect-png-8219953_14
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 1047
+        width: 263
+        height: 254
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b00e345c344ee4ee0800000000000000
+      internalID: -1274830664775770101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngkey.com-slash-effect-png-8219953_64
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 528
+        width: 288
+        height: 261
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc3adc3a0646da320800000000000000
+      internalID: 2570821328526222287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngkey.com-slash-effect-png-8219953_78
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 520
+        width: 292
+        height: 281
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a281a879bf0b1ee00800000000000000
+      internalID: 1072332780916578346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngkey.com-slash-effect-png-8219953_86
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 506
+        width: 307
+        height: 290
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2876ba5613a523f0800000000000000
+      internalID: -926154831948253137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 444784669a3cff24085eacbf30137e6a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pngkey.com-slash-effect-png-8219953_0: -4737568094357179052
+      pngkey.com-slash-effect-png-8219953_1: -4319349207834224348
+      pngkey.com-slash-effect-png-8219953_10: 4627296396916128457
+      pngkey.com-slash-effect-png-8219953_100: -6454291819224535831
+      pngkey.com-slash-effect-png-8219953_101: 6177856315205951243
+      pngkey.com-slash-effect-png-8219953_102: 3176220945601866107
+      pngkey.com-slash-effect-png-8219953_103: 5270286989187624132
+      pngkey.com-slash-effect-png-8219953_104: 5550311680460322955
+      pngkey.com-slash-effect-png-8219953_105: 7329917210866421421
+      pngkey.com-slash-effect-png-8219953_106: 1701117906259867299
+      pngkey.com-slash-effect-png-8219953_107: 4382467789601300303
+      pngkey.com-slash-effect-png-8219953_108: -5585501167697321325
+      pngkey.com-slash-effect-png-8219953_109: 9167745323358806219
+      pngkey.com-slash-effect-png-8219953_11: 7481063952174745904
+      pngkey.com-slash-effect-png-8219953_110: 9039816615585495788
+      pngkey.com-slash-effect-png-8219953_111: 19289316588844246
+      pngkey.com-slash-effect-png-8219953_112: 4976889166648321728
+      pngkey.com-slash-effect-png-8219953_12: -2380935587965857437
+      pngkey.com-slash-effect-png-8219953_13: -6670531552896736162
+      pngkey.com-slash-effect-png-8219953_14: -1274830664775770101
+      pngkey.com-slash-effect-png-8219953_15: -6337730788411417247
+      pngkey.com-slash-effect-png-8219953_16: -427884464239544936
+      pngkey.com-slash-effect-png-8219953_17: 5638047919866391656
+      pngkey.com-slash-effect-png-8219953_18: -5041807779158368251
+      pngkey.com-slash-effect-png-8219953_19: 3840833480427807583
+      pngkey.com-slash-effect-png-8219953_2: 5844036449938383429
+      pngkey.com-slash-effect-png-8219953_20: 6794591745344611429
+      pngkey.com-slash-effect-png-8219953_21: -458380515862479457
+      pngkey.com-slash-effect-png-8219953_22: -4768265085774587362
+      pngkey.com-slash-effect-png-8219953_23: 4933190905838796696
+      pngkey.com-slash-effect-png-8219953_24: -3937241690112932147
+      pngkey.com-slash-effect-png-8219953_25: -3634585317193188005
+      pngkey.com-slash-effect-png-8219953_26: -8894359344559390097
+      pngkey.com-slash-effect-png-8219953_27: 2104237988771453056
+      pngkey.com-slash-effect-png-8219953_28: 2966862148639803036
+      pngkey.com-slash-effect-png-8219953_29: 7632537528264260266
+      pngkey.com-slash-effect-png-8219953_3: 8349965529014961183
+      pngkey.com-slash-effect-png-8219953_30: -6375749465964482251
+      pngkey.com-slash-effect-png-8219953_31: 2509442409951846083
+      pngkey.com-slash-effect-png-8219953_32: -6128641403841429943
+      pngkey.com-slash-effect-png-8219953_33: 8766885176060741031
+      pngkey.com-slash-effect-png-8219953_34: -3934013796715476625
+      pngkey.com-slash-effect-png-8219953_35: -7679428475272152762
+      pngkey.com-slash-effect-png-8219953_36: -597766389725840924
+      pngkey.com-slash-effect-png-8219953_37: -4985713407315216984
+      pngkey.com-slash-effect-png-8219953_38: -731059764339883173
+      pngkey.com-slash-effect-png-8219953_39: 7849788077858570994
+      pngkey.com-slash-effect-png-8219953_4: 7142920764412364386
+      pngkey.com-slash-effect-png-8219953_40: -7441871215983517496
+      pngkey.com-slash-effect-png-8219953_41: -5723237399319551318
+      pngkey.com-slash-effect-png-8219953_42: -261736166279347000
+      pngkey.com-slash-effect-png-8219953_43: 277858978039224329
+      pngkey.com-slash-effect-png-8219953_44: -4754825262678140781
+      pngkey.com-slash-effect-png-8219953_45: 1355288869624364746
+      pngkey.com-slash-effect-png-8219953_46: 5280668258897560632
+      pngkey.com-slash-effect-png-8219953_47: 4014929147282436880
+      pngkey.com-slash-effect-png-8219953_48: -7135674500722332046
+      pngkey.com-slash-effect-png-8219953_49: 2687275571392350058
+      pngkey.com-slash-effect-png-8219953_5: 3349187383371129131
+      pngkey.com-slash-effect-png-8219953_50: 8090995162765945798
+      pngkey.com-slash-effect-png-8219953_51: -965384674753814089
+      pngkey.com-slash-effect-png-8219953_52: 6531442858306291591
+      pngkey.com-slash-effect-png-8219953_53: -5170559822816216799
+      pngkey.com-slash-effect-png-8219953_54: 6610783437769394324
+      pngkey.com-slash-effect-png-8219953_55: 2173114825191696374
+      pngkey.com-slash-effect-png-8219953_56: 5425112383359831107
+      pngkey.com-slash-effect-png-8219953_57: -7097521906214016299
+      pngkey.com-slash-effect-png-8219953_58: 8008408070016618192
+      pngkey.com-slash-effect-png-8219953_59: 5094008050267624826
+      pngkey.com-slash-effect-png-8219953_6: -7197151579850638016
+      pngkey.com-slash-effect-png-8219953_60: 5257233445535333653
+      pngkey.com-slash-effect-png-8219953_61: -7643818080530658875
+      pngkey.com-slash-effect-png-8219953_62: 3308663768318690943
+      pngkey.com-slash-effect-png-8219953_63: -5243388705619581841
+      pngkey.com-slash-effect-png-8219953_64: 2570821328526222287
+      pngkey.com-slash-effect-png-8219953_65: 8097354243626017143
+      pngkey.com-slash-effect-png-8219953_66: -7607205461062125013
+      pngkey.com-slash-effect-png-8219953_67: 6210323661155661670
+      pngkey.com-slash-effect-png-8219953_68: 7309644558494735279
+      pngkey.com-slash-effect-png-8219953_69: -9063434078134382276
+      pngkey.com-slash-effect-png-8219953_7: 6339847237366706490
+      pngkey.com-slash-effect-png-8219953_70: -8132989347645254997
+      pngkey.com-slash-effect-png-8219953_71: -3888540863234301771
+      pngkey.com-slash-effect-png-8219953_72: 2919762072558743814
+      pngkey.com-slash-effect-png-8219953_73: -984433850959058028
+      pngkey.com-slash-effect-png-8219953_74: 619291053989097009
+      pngkey.com-slash-effect-png-8219953_75: -4949251657138136077
+      pngkey.com-slash-effect-png-8219953_76: -4580158988237584028
+      pngkey.com-slash-effect-png-8219953_77: -131909452559649545
+      pngkey.com-slash-effect-png-8219953_78: 1072332780916578346
+      pngkey.com-slash-effect-png-8219953_79: -7272687376014959590
+      pngkey.com-slash-effect-png-8219953_8: 3464595247210796998
+      pngkey.com-slash-effect-png-8219953_80: 7541442764833838908
+      pngkey.com-slash-effect-png-8219953_81: 2728878824703039025
+      pngkey.com-slash-effect-png-8219953_82: 4567931432327831964
+      pngkey.com-slash-effect-png-8219953_83: -3253517443090027815
+      pngkey.com-slash-effect-png-8219953_84: 36229705513285761
+      pngkey.com-slash-effect-png-8219953_85: 5048927198424626444
+      pngkey.com-slash-effect-png-8219953_86: -926154831948253137
+      pngkey.com-slash-effect-png-8219953_87: 455430463607351197
+      pngkey.com-slash-effect-png-8219953_88: 4602553713472673005
+      pngkey.com-slash-effect-png-8219953_89: -2936116869804302551
+      pngkey.com-slash-effect-png-8219953_9: 5010417438948120943
+      pngkey.com-slash-effect-png-8219953_90: 6830703217342490641
+      pngkey.com-slash-effect-png-8219953_91: 8316017149201189163
+      pngkey.com-slash-effect-png-8219953_92: -1199668908446483794
+      pngkey.com-slash-effect-png-8219953_93: -4469679111927537998
+      pngkey.com-slash-effect-png-8219953_94: -5677006297666850191
+      pngkey.com-slash-effect-png-8219953_95: -4483336882946963298
+      pngkey.com-slash-effect-png-8219953_96: 1038983079757759191
+      pngkey.com-slash-effect-png-8219953_97: 7545226690447184819
+      pngkey.com-slash-effect-png-8219953_98: 5321509020578400927
+      pngkey.com-slash-effect-png-8219953_99: -3252174465518619574
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
