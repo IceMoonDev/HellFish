@@ -29,6 +29,10 @@ PrefabInstance:
       value: Poisson_Rare
       objectReference: {fileID: 0}
     - target: {fileID: 5815207242338315561, guid: 0e1f0177672846740b4b5669e1ae21bd, type: 3}
+      propertyPath: timeBonus
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5815207242338315561, guid: 0e1f0177672846740b4b5669e1ae21bd, type: 3}
       propertyPath: bloodValue
       value: 30
       objectReference: {fileID: 0}
