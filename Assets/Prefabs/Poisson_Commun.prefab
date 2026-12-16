@@ -214,4 +214,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EdibleFish
   bloodValue: 10
-  bloodVfxPrefab: {fileID: 0}
+  bloodVfxPrefab: {fileID: 3898574464560911321, guid: 5661aa72881e2d1469a4c5d78b0bc83c, type: 3}
