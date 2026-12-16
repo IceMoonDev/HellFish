@@ -137,3 +137,4 @@ crashlytics-build.properties
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
 Assets/Ludo/AssetUI/Title.af~lock~
+Assets/Ludo/AssetUI/Buttons.af~lock~
