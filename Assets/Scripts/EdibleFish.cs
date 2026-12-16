@@ -16,7 +16,11 @@ public class EdibleFish : MonoBehaviour
         isEaten = true;
 
         if (bloodVfxPrefab != null)
-            Instantiate(bloodVfxPrefab, transform.position, Quaternion.identity);
+        {
+            GameObject vfx = Instantiate(bloodVfxPrefab, transform.position, Quaternion.identity);
+            Destroy(vfx, 0.5f); // Remplace 0.5f par la durée réelle de ton clip .anim
+        }
+
 
         Destroy(gameObject);
         return bloodValue;
