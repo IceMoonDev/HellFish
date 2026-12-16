@@ -159,13 +159,13 @@ MonoBehaviour:
     prefab: {fileID: 7796748875555600414, guid: 10046e08a65c4604fa6d115ddf039018, type: 3}
     spawnWeight: 5
   initialFishCount: 5
-  maxFishCount: 12
+  maxFishCount: 16
   spawnInterval: 3
-  spawnAreaSize: {x: 150, y: 100}
-  navMeshSearchRadius: 3
+  spawnAreaSize: {x: 90.2, y: 90.3}
+  navMeshSearchRadius: 5
   maxAttemptsPerSpawn: 10
   player: {fileID: 1375234236}
-  minDistanceFromPlayer: 6
+  minDistanceFromPlayer: 5
 --- !u!4 &210111537
 Transform:
   m_ObjectHideFlags: 0
@@ -175,7 +175,7 @@ Transform:
   m_GameObject: {fileID: 210111535}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.33, y: -0.12, z: 0}
+  m_LocalPosition: {x: 1.5, y: -1.4, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
