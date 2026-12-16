@@ -2,15 +2,30 @@ using UnityEngine;
 
 public class MenuManager : MonoBehaviour
 {
-    public GameObject MenuPrincipal; // à glisser depuis la Hierarchy
+    public GameObject menuPrincipal;
+    public GameObject menuOptions;
 
-    public void CacherMenu()
+    // Appelée automatiquement par Unity au lancement de la scène
+    void Start()
     {
-        MenuPrincipal.SetActive(false);
+        AfficherMenuPrincipal();
     }
 
-    public void AfficherMenu()
+    // Affiche le menu principal et cache tous les autres
+    public void AfficherMenuPrincipal()
     {
-        MenuPrincipal.SetActive(true);
+        menuPrincipal.SetActive(true);
+        menuOptions.SetActive(false);
+    }
+
+    public void OuvrirOptions()
+    {
+        menuPrincipal.SetActive(false);
+        menuOptions.SetActive(true);
+    }
+
+    public void RetourMenu()
+    {
+        AfficherMenuPrincipal();
     }
 }
