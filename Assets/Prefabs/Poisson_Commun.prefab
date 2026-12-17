@@ -162,6 +162,12 @@ MonoBehaviour:
   minWaitTime: 0.5
   maxWaitTime: 2.5
   rotationOffset: -90
+  fleeChance: 0.5
+  detectionRadius: 4
+  safeDistance: 6.5
+  fleeDistance: 6
+  fleeSpeedMultiplier: 1.3
+  fleeUpdateInterval: 0.25
   rotationSpeed: 8
   spriteRenderer: {fileID: 491090872189171061}
 --- !u!70 &6884914045196754759
@@ -214,4 +220,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EdibleFish
   bloodValue: 10
+  timeBonus: 2
   bloodVfxPrefab: {fileID: 9087778030971549405, guid: 4b877c8d56964d34c9919a3ffd97c80f, type: 3}
+  vfxDuration: 0.5

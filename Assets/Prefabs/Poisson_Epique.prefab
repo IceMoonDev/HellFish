@@ -42,11 +42,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6945312649826045166, guid: 0e1f0177672846740b4b5669e1ae21bd, type: 3}
       propertyPath: safeDistance
-      value: 8.5
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 6945312649826045166, guid: 0e1f0177672846740b4b5669e1ae21bd, type: 3}
       propertyPath: detectionRadius
       value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 6945312649826045166, guid: 0e1f0177672846740b4b5669e1ae21bd, type: 3}
+      propertyPath: fleeSpeedMultiplier
+      value: 1.7
       objectReference: {fileID: 0}
     - target: {fileID: 8351459304233445099, guid: 0e1f0177672846740b4b5669e1ae21bd, type: 3}
       propertyPath: m_LocalPosition.x

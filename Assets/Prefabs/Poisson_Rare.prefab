@@ -40,6 +40,22 @@ PrefabInstance:
       propertyPath: bloodVfxPrefab
       value: 
       objectReference: {fileID: 9087778030971549405, guid: 4b877c8d56964d34c9919a3ffd97c80f, type: 3}
+    - target: {fileID: 6945312649826045166, guid: 0e1f0177672846740b4b5669e1ae21bd, type: 3}
+      propertyPath: fleeChance
+      value: 0.55
+      objectReference: {fileID: 0}
+    - target: {fileID: 6945312649826045166, guid: 0e1f0177672846740b4b5669e1ae21bd, type: 3}
+      propertyPath: safeDistance
+      value: 8.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6945312649826045166, guid: 0e1f0177672846740b4b5669e1ae21bd, type: 3}
+      propertyPath: detectionRadius
+      value: 5.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6945312649826045166, guid: 0e1f0177672846740b4b5669e1ae21bd, type: 3}
+      propertyPath: fleeSpeedMultiplier
+      value: 1.5
+      objectReference: {fileID: 0}
     - target: {fileID: 8351459304233445099, guid: 0e1f0177672846740b4b5669e1ae21bd, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.1

@@ -3,6 +3,10 @@ using TMPro;
 
 public class PlayerEat : MonoBehaviour
 {
+    [Header("Attaque")]
+    [SerializeField] private int attackDamage = 10;
+    [SerializeField] private float attackCooldown = 0.4f;
+
     [Header("Références")]
     [SerializeField] private RunTimer runTimer;
 
@@ -10,6 +14,7 @@ public class PlayerEat : MonoBehaviour
     [SerializeField] private TMP_Text bloodText;
 
     public int RunBlood { get; private set; }
+    private float nextAttackTime;
 
     private void Awake()
     {
@@ -22,15 +27,22 @@ public class PlayerEat : MonoBehaviour
         UpdateUI();
     }
 
-    private void OnTriggerEnter2D(Collider2D other)
+    private void OnTriggerStay2D(Collider2D other)
     {
-        if (other.TryGetComponent(out EdibleFish fish) && fish.TryConsume(out int gainedBlood, out float gainedTime))
-        {
-            RunBlood += gainedBlood;
-            UpdateUI();
+        if (Time.time < nextAttackTime) return;
 
-            if (runTimer != null && gainedTime > 0f)
-                runTimer.AddTime(gainedTime);
+        if (other.TryGetComponent(out EdibleFish fish))
+        {
+            nextAttackTime = Time.time + attackCooldown;
+
+            if (fish.TakeDamage(attackDamage, out int gainedBlood, out float gainedTime))
+            {
+                RunBlood += gainedBlood;
+                UpdateUI();
+
+                if (runTimer != null && gainedTime > 0f)
+                    runTimer.AddTime(gainedTime);
+            }
         }
     }
 
