@@ -4,7 +4,7 @@ using TMPro;
 public class PlayerEat : MonoBehaviour
 {
     [Header("Attaque")]
-    [SerializeField] private int attackDamage = 10;
+    [SerializeField] public int attackDamage = 10;
     [SerializeField] private float attackCooldown = 0.4f;
 
     [Header("Références")]

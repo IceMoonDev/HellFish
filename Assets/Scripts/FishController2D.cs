@@ -9,8 +9,8 @@ public class FishController2D : MonoBehaviour
     [SerializeField] private InputActionReference boostAction;
 
     [Header("Nage")]
-    [SerializeField] private float swimForce = 20f;
-    [SerializeField] private float maxSpeed = 7f;
+    [SerializeField] public float swimForce = 20f;
+    [SerializeField] public float maxSpeed = 7f;
     [SerializeField] private float rotationSpeed = 8f;
     [SerializeField] private float rotationOffset = -90f;
 
