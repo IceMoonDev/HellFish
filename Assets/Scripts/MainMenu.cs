@@ -6,7 +6,7 @@ public class MainMenu : MonoBehaviour
 {
      public void PlayGame()
     {
-        SceneManager.LoadSceneAsync("Game");
+        SceneManager.LoadSceneAsync("Ludo2_upgrading");
     }
 
     public void QuitGame()

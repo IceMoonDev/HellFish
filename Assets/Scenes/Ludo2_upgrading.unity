@@ -2696,11 +2696,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 4684354356155568887, guid: 5937b48de6df45048af896ff0a24cce1, type: 3}
       propertyPath: m_Name
-      value: Button
+      value: StartButton
       objectReference: {fileID: 0}
     - target: {fileID: 4684354356155568887, guid: 5937b48de6df45048af896ff0a24cce1, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5650427070604391133, guid: 5937b48de6df45048af896ff0a24cce1, type: 3}
       propertyPath: m_text
