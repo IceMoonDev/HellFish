@@ -1,4 +1,8 @@
+using System.Collections;
+using System.Runtime.CompilerServices;
+using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.UIElements;
 
 public class SpawnZone : MonoBehaviour
 {
@@ -7,11 +11,10 @@ public class SpawnZone : MonoBehaviour
     [SerializeField]
     private Vector3 zoneSize;
 
-    [SerializeField] private float TrashInterval = 6f;
+    [SerializeField] private float TrashInterval = 15f;
 
     void Update()
     {
-        if(Input.GetKeyDown(KeyCode.E))
         {
             GameObject instantiated = Instantiate(Trash);
 
@@ -27,4 +30,28 @@ public class SpawnZone : MonoBehaviour
         Gizmos.color = Color.green;
         Gizmos.DrawWireCube(transform.position, zoneSize);
     }
-}
+
+    public class GenerateEnemies : MonoBehaviour
+    {
+        [Header("Spawning Properties")]
+        public GameObject Trash;
+        public Vector3 spawnPoint;
+        public int maxEnemies = 10;
+        public int minEnemies = 1;
+
+        public float spawnDelay = 5f;
+        private float spawnTimer = 30f;
+
+        public int EnemyCount => GameObject.FindGameObjectsWithTag("Trash").Length;
+
+        private void Start()
+        {
+            spawnTimer = 30f;
+        }
+        private void Uptade()
+        { spawnTimer -= Time.deltaTime;
+        }
+               
+        }
+    }
+
