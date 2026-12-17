@@ -42,8 +42,11 @@ MonoBehaviour:
   m_OverrideGlobalSceneList: 1
   m_Scenes:
   - m_enabled: 1
-    m_path: Assets/Scenes/MenuPrincipal.unity
+    m_path: Assets/Scenes/PrincipalMenu.unity
     m_guid: 1d8d3523943b7024dae9c7c3b4fbf894
+  - m_enabled: 1
+    m_path: Assets/Scenes/Ludo2_upgrading.unity
+    m_guid: fa786c166a68d294c8438df9394543ca
   - m_enabled: 1
     m_path: Assets/Scenes/Game.unity
     m_guid: 0e5dc567787505d4893b946d1ee94d90
