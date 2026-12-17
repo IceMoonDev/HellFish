@@ -3289,7 +3289,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Speed :'
+  m_text: 'Boost?
+
+'
   m_TextDirection: 0
   m_fontAsset: {fileID: 11400000, guid: 28eab4dae3796304884646bad61457bc, type: 2}
   m_sharedMaterial: {fileID: 225491559040249534, guid: 28eab4dae3796304884646bad61457bc, type: 2}
