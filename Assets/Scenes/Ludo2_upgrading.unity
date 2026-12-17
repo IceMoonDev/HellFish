@@ -1989,53 +1989,6 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 8850883345407253571, guid: 5937b48de6df45048af896ff0a24cce1, type: 3}
   m_PrefabInstance: {fileID: 1332980125}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1405308967
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1405308968}
-  - component: {fileID: 1405308969}
-  m_Layer: 0
-  m_Name: UpdatingText
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1405308968
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1405308967}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 382.00842, y: 186.67775, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1405308969
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1405308967}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8745315ad4481114d8f1abc49244f6a2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Updatingtext
-  bloodText: {fileID: 28427506}
-  worldlevel: {fileID: 975026450}
-  Worldlevel: 0
 --- !u!1 &1406299527
 GameObject:
   m_ObjectHideFlags: 0
@@ -3179,4 +3132,3 @@ SceneRoots:
   - {fileID: 48235064}
   - {fileID: 1752095769}
   - {fileID: 554941494}
-  - {fileID: 1405308968}

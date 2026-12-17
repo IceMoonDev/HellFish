@@ -16,7 +16,7 @@ public class FishController2D : MonoBehaviour
 
     [Header("Coup de nageoire (Boost)")]
     [SerializeField] private float boostImpulse = 8f;
-    [SerializeField] private float boostCooldown = 1f;
+    [SerializeField] public float boostCooldown = 1f;
 
     [Header("Visuel")]
     [SerializeField] private SpriteRenderer spriteRenderer;
