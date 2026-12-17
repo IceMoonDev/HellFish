@@ -32,6 +32,14 @@ public class FishSpawner2D : MonoBehaviour
     private readonly List<GameObject> activeFish = new List<GameObject>();
     private float spawnTimer;
 
+    // Ajoute ce champ en haut de la classe FishSpawner2D
+    private NavMeshPath testPath;
+
+    private void Awake()
+    {
+        testPath = new NavMeshPath();
+    }
+
     private void Start()
     {
         for (int i = 0; i < initialFishCount; i++)
@@ -74,6 +82,15 @@ public class FishSpawner2D : MonoBehaviour
 
             if (player != null && Vector2.Distance(spawnPos, player.position) < minDistanceFromPlayer)
                 continue;
+
+            // Vérifie que le point de spawn est dans la même zone d'eau que le joueur (pas dans un îlot isolé)
+            Vector3 referencePos = player != null ? player.position : transform.position;
+            if (!NavMesh.CalculatePath(referencePos, spawnPos, NavMesh.AllAreas, testPath)
+                || testPath.status != NavMeshPathStatus.PathComplete)
+            {
+                continue;
+            }
+
 
             GameObject spawned = Instantiate(prefabToSpawn, spawnPos, Quaternion.identity);
             activeFish.Add(spawned);
