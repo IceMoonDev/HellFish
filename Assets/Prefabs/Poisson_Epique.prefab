@@ -36,6 +36,18 @@ PrefabInstance:
       propertyPath: bloodValue
       value: 100
       objectReference: {fileID: 0}
+    - target: {fileID: 6945312649826045166, guid: 0e1f0177672846740b4b5669e1ae21bd, type: 3}
+      propertyPath: fleeChance
+      value: 0.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 6945312649826045166, guid: 0e1f0177672846740b4b5669e1ae21bd, type: 3}
+      propertyPath: safeDistance
+      value: 8.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6945312649826045166, guid: 0e1f0177672846740b4b5669e1ae21bd, type: 3}
+      propertyPath: detectionRadius
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 8351459304233445099, guid: 0e1f0177672846740b4b5669e1ae21bd, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
