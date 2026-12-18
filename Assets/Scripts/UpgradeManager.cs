@@ -25,6 +25,10 @@ public class UpgradeManager : MonoBehaviour
    [SerializeField] public TMP_Text Damages;
    [SerializeField] public TMP_Text Boostcooldown;
     [SerializeField] private GameObject playerPrefab;
+    public void UpgradeSpeed()    { UpgradeStats.SpeedBonus += 0.5f; }
+    public void UpgradeSwim()     { UpgradeStats.SwimForceBonus += 1f; }
+    public void UpgradeDamage()   { UpgradeStats.DamageBonus += 2; }
+    public void UpgradeBoost()    { UpgradeStats.BoostCooldownReduction += 0.1f; }
     void Update()
     {
         bloodText.text = BloodBank.TotalBlood.ToString();
