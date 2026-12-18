@@ -7,25 +7,24 @@ public class Trash : MonoBehaviour
     [SerializeField] private float effectDuration = 5f;
     [SerializeField] private float shrinkDuration = 0.5f;
 
-    [SerializeField] private GameObject speedChangeSignPrefab; // assigner prefab dans l'inspecteur
+    [SerializeField] private GameObject speedChangeSignPrefab;
 
     private bool isBeingEaten = false;
 
-    private void OnTriggerEnter2D(Collider2D other)
+    private void OnTriggerEnter(Collider other)
     {
         if (isBeingEaten) return;
 
         if (other.CompareTag("Player"))
         {
-            FishController2D player = other.GetComponent<FishController2D>();
+            FishController2D player = other.GetComponentInParent<FishController2D>();
             if (player != null)
             {
                 bool isBuff = Random.value > 0.5f;
                 float effect = isBuff ? speedChangeAmount : -speedChangeAmount;
-                player.ModifySpeed(effect, effectDuration);
+                TemporarySpeedEffect.Apply(player, effect, effectDuration);
 
-                // Affiche le signe au-dessus du joueur
-                ShowSpeedChangeSign(other.transform.position, isBuff);
+                ShowSpeedChangeSign(player.transform.position, isBuff);
             }
 
             StartCoroutine(ShrinkAndDestroy());
@@ -36,14 +35,8 @@ public class Trash : MonoBehaviour
     {
         if (speedChangeSignPrefab == null) return;
 
-        // Positionner légèrement au-dessus du joueur
-        Vector3 spawnPos = position + new Vector3(0, 1f, 0);
-
-        // Instancier le texte (le canvas doit être en mode World Space ou gérer autrement)
+        Vector3 spawnPos = position + Vector3.up * 1.5f;
         GameObject signObj = Instantiate(speedChangeSignPrefab, spawnPos, Quaternion.identity);
-
-        // Si ton Canvas est en Screen Space Overlay, il faut convertir la position monde en écran
-        // Sinon, mets le Canvas en World Space pour ce cas.
 
         SpeedChangeSign signScript = signObj.GetComponent<SpeedChangeSign>();
         if (signScript != null)
@@ -57,18 +50,14 @@ public class Trash : MonoBehaviour
         isBeingEaten = true;
 
         Vector3 originalScale = transform.localScale;
-        Vector3 targetScale = Vector3.zero;
-
         float elapsed = 0f;
 
         while (elapsed < shrinkDuration)
         {
-            transform.localScale = Vector3.Lerp(originalScale, targetScale, elapsed / shrinkDuration);
+            transform.localScale = Vector3.Lerp(originalScale, Vector3.zero, elapsed / shrinkDuration);
             elapsed += Time.deltaTime;
             yield return null;
         }
-
-        transform.localScale = targetScale;
 
         Destroy(gameObject);
     }

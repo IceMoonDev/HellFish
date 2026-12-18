@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 1726139858963584632}
   - component: {fileID: 648087278477943854}
   - component: {fileID: 5216185670831746207}
-  - component: {fileID: -6304263642698497313}
+  - component: {fileID: -7098316080375605038}
   m_Layer: 0
   m_Name: Trash
   m_TagString: Trash
@@ -106,16 +106,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 307c7aaa48c8b984ca0177037d4eb8be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EatTrash
---- !u!58 &-6304263642698497313
-CircleCollider2D:
+  speedChangeAmount: 2
+  effectDuration: 5
+  shrinkDuration: 0.5
+  speedChangeSignPrefab: {fileID: 0}
+--- !u!135 &-7098316080375605038
+SphereCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5513628432754054502}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -124,21 +125,9 @@ CircleCollider2D:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
   m_IsTrigger: 1
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
   m_Radius: 2.2549999
+  m_Center: {x: 0, y: 0, z: 0}
