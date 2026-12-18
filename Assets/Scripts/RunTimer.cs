@@ -4,6 +4,9 @@ using TMPro;
 
 public class RunTimer : MonoBehaviour
 {
+    [Header("Navigation")]
+    [SerializeField] private string upgradeMenuSceneName = "NomDeTaSceneMenu";
+
     [Header("Réglages du Timer")]
     [SerializeField] private float startingTime = 30f;
     [SerializeField] private float maxTime = 60f;
@@ -89,6 +92,13 @@ public class RunTimer : MonoBehaviour
         int minutes = Mathf.FloorToInt(currentTime / 60f);
         int seconds = Mathf.FloorToInt(currentTime % 60f);
         timerText.text = $"{minutes:00}:{seconds:00}";
+    }
+
+    // À relier au bouton "Rejouer" de ton écran de fin de manche
+    public void LoadUpgradeMenu()
+    {
+        Time.timeScale = 1f; // Indispensable : EndRun() a mis le temps en pause à 0
+        SceneManager.LoadScene(upgradeMenuSceneName);
     }
 
     // À relier au bouton "Rejouer" de ton écran de fin de manche
