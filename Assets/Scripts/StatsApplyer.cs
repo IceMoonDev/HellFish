@@ -29,5 +29,11 @@ public static class StatsApplyer
            fish.maxSpeed += UpgradeStats.SpeedBonus;
 
         }
+
+        if (eat != null)
+        {
+          eat.attackDamage += UpgradeStats.DamageBonus;
+            Debug.Log("Damage = " + eat.attackDamage);
+        }
     }
 }
