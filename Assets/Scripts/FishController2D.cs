@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-[RequireComponent(typeof(Rigidbody2D))]
+[RequireComponent(typeof(Rigidbody))]
 public class FishController2D : MonoBehaviour
 {
     [Header("Inputs")]
@@ -12,7 +12,7 @@ public class FishController2D : MonoBehaviour
     [SerializeField] public float swimForce = 20f;
     [SerializeField] public float maxSpeed = 7f;
     [SerializeField] private float rotationSpeed = 8f;
-    [SerializeField] private float rotationOffset = -90f;
+    [SerializeField] private float rotationOffset = 0f; // Mets -90 si ton sprite pointe vers le haut
 
     [Header("Coup de nageoire (Boost)")]
     [SerializeField] private float boostImpulse = 8f;
@@ -21,14 +21,14 @@ public class FishController2D : MonoBehaviour
     [Header("Visuel")]
     [SerializeField] private SpriteRenderer spriteRenderer;
 
-    private Rigidbody2D rb;
+    private Rigidbody rb;
     private Vector2 moveInput;
     private bool boostQueued;
     private float nextBoostTime;
 
     private void Awake()
     {
-        rb = GetComponent<Rigidbody2D>();
+        rb = GetComponent<Rigidbody>();
         if (spriteRenderer == null)
             spriteRenderer = GetComponentInChildren<SpriteRenderer>();
     }
@@ -59,17 +59,18 @@ public class FishController2D : MonoBehaviour
 
     private void FixedUpdate()
     {
-        // 1. Propulsion dans l'eau
+        // 1. Propulsion dans l'eau (plan X/Y uniquement)
         if (moveInput.sqrMagnitude > 0.01f)
         {
-            rb.AddForce(moveInput.normalized * swimForce, ForceMode2D.Force);
+            Vector3 forceDir = new Vector3(moveInput.x, moveInput.y, 0f).normalized;
+            rb.AddForce(forceDir * swimForce, ForceMode.Force);
 
-            // 2. Rotation fluide vers la direction de nage
+            // 2. Rotation fluide autour de l'axe Z
             float targetAngle = Mathf.Atan2(moveInput.y, moveInput.x) * Mathf.Rad2Deg + rotationOffset;
-            float smoothAngle = Mathf.LerpAngle(rb.rotation, targetAngle, rotationSpeed * Time.fixedDeltaTime);
-            rb.MoveRotation(smoothAngle);
+            float smoothAngle = Mathf.LerpAngle(rb.rotation.eulerAngles.z, targetAngle, rotationSpeed * Time.fixedDeltaTime);
+            rb.MoveRotation(Quaternion.Euler(0f, 0f, smoothAngle));
 
-            // 3. Retourner le sprite verticalement quand il nage à gauche (évite qu'il soit sur le dos)
+            // 3. Retourner le sprite quand il nage à gauche
             if (spriteRenderer != null && Mathf.Abs(moveInput.x) > 0.05f)
                 spriteRenderer.flipY = moveInput.x < 0f;
         }
@@ -77,16 +78,18 @@ public class FishController2D : MonoBehaviour
         // 4. Coup de nageoire (impulsion)
         if (boostQueued)
         {
-            Vector2 boostDir = moveInput.sqrMagnitude > 0.01f ? moveInput.normalized : (Vector2)transform.right;
-            rb.AddForce(boostDir * boostImpulse, ForceMode2D.Impulse);
+            Vector3 boostDir = moveInput.sqrMagnitude > 0.01f
+                ? new Vector3(moveInput.x, moveInput.y, 0f).normalized
+                : new Vector3(transform.right.x, transform.right.y, 0f).normalized;
+
+            rb.AddForce(boostDir * boostImpulse, ForceMode.Impulse);
             boostQueued = false;
         }
 
-        // 5. Plafonner la vitesse de croisière (en laissant le boost dépasser brièvement)
-        // Remplace rb.linearVelocity par rb.velocity si tu es sous Unity 2022 ou antérieur
+        // 5. Plafonner la vitesse de croisière
         if (rb.linearVelocity.magnitude > maxSpeed && Time.time > nextBoostTime - boostCooldown + 0.25f)
         {
-            rb.linearVelocity = Vector2.Lerp(rb.linearVelocity, rb.linearVelocity.normalized * maxSpeed, 5f * Time.fixedDeltaTime);
+            rb.linearVelocity = Vector3.Lerp(rb.linearVelocity, rb.linearVelocity.normalized * maxSpeed, 5f * Time.fixedDeltaTime);
         }
     }
 }

@@ -27,12 +27,15 @@ public class PlayerEat : MonoBehaviour
         UpdateUI();
     }
 
-    private void OnTriggerStay2D(Collider2D other)
+    private void OnTriggerStay(Collider other)
     {
+        Debug.Log("Contact 3D avec : " + other.name);
+
         if (Time.time < nextAttackTime) return;
 
         if (other.TryGetComponent(out EdibleFish fish))
         {
+            Debug.Log("EdibleFish trouvé ! Dégâts : " + attackDamage);
             nextAttackTime = Time.time + attackCooldown;
 
             if (fish.TakeDamage(attackDamage, out int gainedBlood, out float gainedTime))
@@ -45,6 +48,7 @@ public class PlayerEat : MonoBehaviour
             }
         }
     }
+
 
     private void UpdateUI()
     {
