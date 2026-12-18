@@ -106,10 +106,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 307c7aaa48c8b984ca0177037d4eb8be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EatTrash
-  speedChangeAmount: 2
-  effectDuration: 5
-  shrinkDuration: 0.5
-  speedChangeSignPrefab: {fileID: 0}
+  buffChance: 0.9
+  buffAmount: 1.5
+  debuffAmount: 1
+  effectDuration: 3
+  shrinkDuration: 1
+  eatRadius: 1.5
 --- !u!135 &-7098316080375605038
 SphereCollider:
   m_ObjectHideFlags: 0

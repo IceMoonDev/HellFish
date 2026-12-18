@@ -4,55 +4,50 @@ using System.Collections;
 public class Trash : MonoBehaviour
 {
     [Header("Effet de vitesse")]
-    [SerializeField, Range(0f, 1f)] private float buffChance = 0.7f; // 70 % de buff, 30 % de débuff
-    [SerializeField] private float buffAmount = 100f;
-    [SerializeField] private float debuffAmount = 0f;
+    [SerializeField, Range(0f, 1f)] private float buffChance = 0.7f;
+    [SerializeField] private float buffAmount = 2f;
+    [SerializeField] private float debuffAmount = 1.5f;
     [SerializeField] private float effectDuration = 5f;
     [SerializeField] private float shrinkDuration = 0.5f;
 
-    [SerializeField] private GameObject speedChangeSignPrefab;
+    [Header("Détection")]
+    [SerializeField] private float eatRadius = 1.5f;
 
     private bool isBeingEaten = false;
+    private FishController2D player;
 
-    private void OnTriggerEnter(Collider other)
+    private void Start()
     {
-        if (isBeingEaten) return;
-
-        if (other.CompareTag("Player"))
-        {
-            FishController2D player = other.GetComponentInParent<FishController2D>();
-            if (player != null)
-            {
-                bool isBuff = Random.value < buffChance;
-                float effect = isBuff ? buffAmount : -debuffAmount;
-                TemporarySpeedEffect.Apply(player, effect, effectDuration);
-                ShowSpeedChangeSign(player.transform.position, isBuff);
-
-                ShowSpeedChangeSign(player.transform.position, isBuff);
-            }
-
-            StartCoroutine(ShrinkAndDestroy());
-        }
+        player = FindAnyObjectByType<FishController2D>();
+        if (player == null)
+            Debug.LogError("Trash : aucun FishController2D trouvé dans la scène !");
     }
 
-    private void ShowSpeedChangeSign(Vector3 position, bool isBuff)
+    private void Update()
     {
-        if (speedChangeSignPrefab == null) return;
+        if (isBeingEaten || player == null) return;
 
-        Vector3 spawnPos = position + Vector3.up * 1.5f;
-        GameObject signObj = Instantiate(speedChangeSignPrefab, spawnPos, Quaternion.identity);
+        if (Vector3.Distance(transform.position, player.transform.position) <= eatRadius)
+            Eat();
+    }
 
-        SpeedChangeSign signScript = signObj.GetComponent<SpeedChangeSign>();
-        if (signScript != null)
-        {
-            signScript.Init(isBuff);
-        }
+    private void Eat()
+    {
+        isBeingEaten = true;
+
+        bool isBuff = Random.value < buffChance;
+        float effect = isBuff ? buffAmount : -debuffAmount;
+
+        Debug.Log("Trash mangé : " + (isBuff ? "BUFF" : "DEBUFF"));
+
+        TemporarySpeedEffect.Apply(player, effect, effectDuration);
+        SpeedChangeSign.Spawn(player.transform.position + Vector3.up * 1.5f, isBuff);
+
+        StartCoroutine(ShrinkAndDestroy());
     }
 
     private IEnumerator ShrinkAndDestroy()
     {
-        isBeingEaten = true;
-
         Vector3 originalScale = transform.localScale;
         float elapsed = 0f;
 
@@ -64,5 +59,11 @@ public class Trash : MonoBehaviour
         }
 
         Destroy(gameObject);
+    }
+
+    private void OnDrawGizmosSelected()
+    {
+        Gizmos.color = Color.yellow;
+        Gizmos.DrawWireSphere(transform.position, eatRadius);
     }
 }
