@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using TMPro;
-using System.Diagnostics;
+
 
 
 public class UpgradeManager : MonoBehaviour
@@ -26,21 +26,20 @@ public class UpgradeManager : MonoBehaviour
    [SerializeField] public TMP_Text Boostcooldown;
     [SerializeField] private GameObject playerPrefab;
     public void UpgradeSpeed()    { UpgradeStats.SpeedBonus += 0.5f; }
-    public void UpgradeSwim()     { UpgradeStats.SwimForceBonus += 1f; }
     public void UpgradeDamage()   { UpgradeStats.DamageBonus += 2; }
-    public void UpgradeBoost()    { UpgradeStats.BoostCooldownReduction += 0.1f; }
+   public void UpgradeBoost() { UpgradeStats.BoostCooldownReduction += 0.1f; }
+
     void Update()
     {
-        bloodText.text = BloodBank.TotalBlood.ToString();
-        worldlevel.text = Worldlevel.ToString();
+       bloodText.text = BloodBank.TotalBlood.ToString();
+     worldlevel.text = Worldlevel.ToString();
 
-        var fish = playerPrefab.GetComponentInChildren<FishController2D>();
+      var fish = playerPrefab.GetComponentInChildren<FishController2D>();
         var playerEat = playerPrefab.GetComponentInChildren<PlayerEat>();
 
-        Speed.text = fish.maxSpeed.ToString();
-        Swimforce.text = fish.swimForce.ToString();
-        Damages.text = playerEat.attackDamage.ToString();
-        Boostcooldown.text = fish.boostCooldown.ToString();
+       Speed.text = (fish.maxSpeed + UpgradeStats.SpeedBonus).ToString("0.#");
+       Damages.text = (playerEat.attackDamage + UpgradeStats.DamageBonus).ToString();
+       Boostcooldown.text = Mathf.Max(0.2f, fish.boostCooldown - UpgradeStats.BoostCooldownReduction).ToString("0.0#");
     }
     //finupdate
 
