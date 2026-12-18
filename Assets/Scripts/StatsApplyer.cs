@@ -1,20 +1,33 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
-public class StatsApplier : MonoBehaviour
+public static class StatsApplyer
 {
-    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-    static void Init() { new GameObject("StatsApplier").AddComponent<StatsApplier>(); }
-
-    void Start()
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
+    static void Init()
     {
-        var fish = FindAnyObjectByType<FishController2D>();
-        var eat = FindAnyObjectByType<PlayerEat>();
-        if (fish != null)
+        SceneManager.sceneLoaded += OnSceneLoaded;
+    }
+
+    static void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+    {
+        if (scene.name != "Game") return;
+
+        var fish = Object.FindAnyObjectByType<FishController2D>();
+        var eat = Object.FindAnyObjectByType<PlayerEat>();
+
+       if (fish != null)
         {
-            fish.maxSpeed += UpgradeStats.SpeedBonus;
-            fish.swimForce += UpgradeStats.SwimForceBonus;
-            fish.boostCooldown = Mathf.Max(0.2f, fish.boostCooldown - UpgradeStats.BoostCooldownReduction);
+            var rb = fish.GetComponent<Rigidbody>();
+            if (rb != null)
+            {
+                Debug.Log("reduceDampling");
+                rb.linearDamping = Mathf.Max(0.1f, rb.linearDamping - UpgradeStats.SpeedBonus);
+            }
+
+           fish.boostCooldown = Mathf.Max(0.2f, fish.boostCooldown - UpgradeStats.BoostCooldownReduction);
+           fish.maxSpeed += UpgradeStats.SpeedBonus;
+
         }
-        if (eat != null) eat.attackDamage += UpgradeStats.DamageBonus;
     }
 }
