@@ -191029,6 +191029,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1056759788656608866, guid: a7212a32367cc464ea654963edc7f229, type: 3}
+      propertyPath: maxTime
+      value: 120
+      objectReference: {fileID: 0}
+    - target: {fileID: 1056759788656608866, guid: a7212a32367cc464ea654963edc7f229, type: 3}
       propertyPath: timerText
       value: 
       objectReference: {fileID: 21332965}
@@ -191036,6 +191040,10 @@ PrefabInstance:
       propertyPath: endRunPanel
       value: 
       objectReference: {fileID: 451568056}
+    - target: {fileID: 1056759788656608866, guid: a7212a32367cc464ea654963edc7f229, type: 3}
+      propertyPath: startingTime
+      value: 60
+      objectReference: {fileID: 0}
     - target: {fileID: 1056759788656608866, guid: a7212a32367cc464ea654963edc7f229, type: 3}
       propertyPath: runBloodSummaryText
       value: 
