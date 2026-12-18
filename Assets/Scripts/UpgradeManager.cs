@@ -18,28 +18,27 @@ public class UpgradeManager : MonoBehaviour
      [SerializeField] private TMP_Text bloodText;
      [SerializeField] private TMP_Text worldlevel;
      public float Worldlevel;
-    void Update()
-    {
-        bloodText.text = BloodBank.TotalBlood.ToString();
-        worldlevel.text = Worldlevel.ToString();
-    }
-    //finupdate
-
-    //recup stats
+         //recup stats
     [Header("Stats")]
    [SerializeField] public TMP_Text Speed;
    [SerializeField] public TMP_Text Swimforce;
    [SerializeField] public TMP_Text Damages;
    [SerializeField] public TMP_Text Boostcooldown;
-   [SerializeField] public FishController2D fishController;
-   [SerializeField] public PlayerEat fishdmg;
-
-   void Stats()
+    [SerializeField] private GameObject playerPrefab;
+    void Update()
     {
-        Speed.text = fishController.maxSpeed.ToString();
-        Swimforce.text = fishController.swimForce.ToString();
-        Damages.text = fishdmg.attackDamage.ToString();
-        Boostcooldown.text = fishController.boostCooldown.ToString();
+        bloodText.text = BloodBank.TotalBlood.ToString();
+        worldlevel.text = Worldlevel.ToString();
+
+        var fish = playerPrefab.GetComponentInChildren<FishController2D>();
+        var playerEat = playerPrefab.GetComponentInChildren<PlayerEat>();
+
+        Speed.text = fish.maxSpeed.ToString();
+        Swimforce.text = fish.swimForce.ToString();
+        Damages.text = playerEat.attackDamage.ToString();
+        Boostcooldown.text = fish.boostCooldown.ToString();
     }
+    //finupdate
+
 
 }

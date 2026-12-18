@@ -1,2 +1,18 @@
 fileFormatVersion: 2
 guid: 9867c6aac12059c4896fcabb8d4f5257
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - bloodText: {instanceID: 0}
+  - worldlevel: {instanceID: 0}
+  - Speed: {instanceID: 0}
+  - Swimforce: {instanceID: 0}
+  - Damages: {instanceID: 0}
+  - Boostcooldown: {instanceID: 0}
+  - playerPrefab: {fileID: 5860286376556349506, guid: a7212a32367cc464ea654963edc7f229, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
