@@ -258,6 +258,57 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 21332963}
   m_CullTransparentMesh: 1
+--- !u!1 &52267928
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 52267930}
+  - component: {fileID: 52267929}
+  m_Layer: 0
+  m_Name: TrashSpawn
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &52267929
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 52267928}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4da3258bffc2aa545801a11d1767b62d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  Trash: {fileID: 5513628432754054502, guid: 77bd7ce968b17f7488813b64eee81c4c, type: 3}
+  zoneSize: {x: 97.7, y: 104, z: 0}
+  spawnInterval: 1.5
+  maxTrash: 10
+  sampleDistance: 2
+  maxAttempts: 10
+  heightOffset: 0
+--- !u!4 &52267930
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 52267928}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 4.7, y: 46.2, z: -0.2}
+  m_LocalScale: {x: 1, y: 1, z: 0.282578}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &210111535
 GameObject:
   m_ObjectHideFlags: 0
@@ -191079,3 +191130,4 @@ SceneRoots:
   - {fileID: 635965811}
   - {fileID: 1349831033}
   - {fileID: 297021935}
+  - {fileID: 52267930}

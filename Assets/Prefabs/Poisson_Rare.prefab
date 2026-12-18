@@ -36,6 +36,14 @@ PrefabInstance:
       propertyPath: m_Color.r
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 491090872189171061, guid: 0e1f0177672846740b4b5669e1ae21bd, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 491090872189171061, guid: 0e1f0177672846740b4b5669e1ae21bd, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2079898454509024657, guid: 0e1f0177672846740b4b5669e1ae21bd, type: 3}
       propertyPath: m_Speed
       value: 4
@@ -44,6 +52,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Poisson_Rare
       objectReference: {fileID: 0}
+    - target: {fileID: 3557197284832628447, guid: 0e1f0177672846740b4b5669e1ae21bd, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -2112482794891789503, guid: 062c48f5a129fc5429558e9017e06405, type: 3}
     - target: {fileID: 5815207242338315561, guid: 0e1f0177672846740b4b5669e1ae21bd, type: 3}
       propertyPath: timeBonus
       value: 5
