@@ -185845,9 +185845,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   Trash: {fileID: 5513628432754054502, guid: 77bd7ce968b17f7488813b64eee81c4c, type: 3}
-  zoneSize: {x: 35.8, y: 26.3, z: 0}
+  zoneSize: {x: 97.7, y: 104, z: 0}
   spawnInterval: 1.5
   maxTrash: 10
+  sampleDistance: 2
+  maxAttempts: 10
+  heightOffset: 0
 --- !u!4 &1343979858
 Transform:
   m_ObjectHideFlags: 0
@@ -185857,7 +185860,7 @@ Transform:
   m_GameObject: {fileID: 1343979856}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0.2}
+  m_LocalPosition: {x: 4.7, y: 46.2, z: -0.2}
   m_LocalScale: {x: 1, y: 1, z: 0.282578}
   m_ConstrainProportionsScale: 0
   m_Children: []
