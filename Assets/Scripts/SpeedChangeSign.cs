@@ -13,8 +13,9 @@ public class SpeedChangeSign : MonoBehaviour
     {
         if (label == null) label = GetComponentInChildren<TMP_Text>();
 
-        label.text = isBuff ? "+ Vitesse" : "- Vitesse";
-        label.color = isBuff ? Color.green : Color.red;
+        label.text = isBuff ? "+" : "\u2212";
+               label.color = isBuff ? Color.green : Color.red;
+        label.fontStyle = FontStyles.Bold;
     }
 
     private void Update()
