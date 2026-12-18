@@ -23,7 +23,7 @@ public class FishController2D : MonoBehaviour
 
     private Rigidbody rb;
     private Vector2 moveInput;
-    private bool boostQueued;
+    public bool boostQueued;
     private float nextBoostTime;
 
     private void Awake()
