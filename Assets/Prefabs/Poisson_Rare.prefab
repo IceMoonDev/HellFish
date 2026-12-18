@@ -8,6 +8,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -5247645398259101273, guid: 0e1f0177672846740b4b5669e1ae21bd, type: 3}
+      propertyPath: m_Height
+      value: 2.26
+      objectReference: {fileID: 0}
+    - target: {fileID: -5247645398259101273, guid: 0e1f0177672846740b4b5669e1ae21bd, type: 3}
+      propertyPath: m_Radius
+      value: 0.58
+      objectReference: {fileID: 0}
+    - target: {fileID: -5247645398259101273, guid: 0e1f0177672846740b4b5669e1ae21bd, type: 3}
+      propertyPath: m_Center.y
+      value: -0.00000010837208
+      objectReference: {fileID: 0}
     - target: {fileID: 491090872189171061, guid: 0e1f0177672846740b4b5669e1ae21bd, type: 3}
       propertyPath: m_Color.b
       value: 0.6902311
