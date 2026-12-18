@@ -32,7 +32,7 @@ public class UpgradeManager : MonoBehaviour
     void Update()
     {
        bloodText.text = BloodBank.TotalBlood.ToString();
-     worldlevel.text = Worldlevel.ToString();
+       worldlevel.text = Worldlevel.ToString();
 
       var fish = playerPrefab.GetComponentInChildren<FishController2D>();
         var playerEat = playerPrefab.GetComponentInChildren<PlayerEat>();
@@ -40,6 +40,7 @@ public class UpgradeManager : MonoBehaviour
        Speed.text = (fish.maxSpeed + UpgradeStats.SpeedBonus).ToString("0.#");
        Damages.text = (playerEat.attackDamage + UpgradeStats.DamageBonus).ToString();
        Boostcooldown.text = Mathf.Max(0.2f, fish.boostCooldown - UpgradeStats.BoostCooldownReduction).ToString("0.0#");
+       Swimforce.text = fish.swimForce.ToString();
     }
     //finupdate
 
