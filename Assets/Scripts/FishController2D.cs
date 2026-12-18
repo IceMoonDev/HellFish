@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -12,7 +13,7 @@ public class FishController2D : MonoBehaviour
     [SerializeField] public float swimForce = 20f;
     [SerializeField] public float maxSpeed = 7f;
     [SerializeField] private float rotationSpeed = 8f;
-    [SerializeField] private float rotationOffset = 0f; // Mets -90 si ton sprite pointe vers le haut
+    [SerializeField] private float rotationOffset = 0f;
 
     [Header("Coup de nageoire (Boost)")]
     [SerializeField] private float boostImpulse = 8f;
@@ -29,6 +30,7 @@ public class FishController2D : MonoBehaviour
     private void Awake()
     {
         rb = GetComponent<Rigidbody>();
+
         if (spriteRenderer == null)
             spriteRenderer = GetComponentInChildren<SpriteRenderer>();
     }
@@ -50,7 +52,20 @@ public class FishController2D : MonoBehaviour
         if (moveAction != null)
             moveInput = moveAction.action.ReadValue<Vector2>();
 
-        if (boostAction != null && boostAction.action.WasPressedThisFrame() && Time.time >= nextBoostTime)
+        if (boostAction != null &&
+            boostAction.action.WasPressedThisFrame())
+        {
+            Dash();
+        }
+    }
+
+    // Fonction utilisable par le clavier et le bouton UI
+    public void Dash()
+    {
+        if (!isActiveAndEnabled)
+            return;
+
+        if (Time.time >= nextBoostTime && !boostQueued)
         {
             boostQueued = true;
             nextBoostTime = Time.time + boostCooldown;
@@ -59,37 +74,66 @@ public class FishController2D : MonoBehaviour
 
     private void FixedUpdate()
     {
-        // 1. Propulsion dans l'eau (plan X/Y uniquement)
+        // Propulsion dans l'eau
         if (moveInput.sqrMagnitude > 0.01f)
         {
-            Vector3 forceDir = new Vector3(moveInput.x, moveInput.y, 0f).normalized;
+            Vector3 forceDir = new Vector3(
+                moveInput.x, moveInput.y, 0f
+            ).normalized;
+
             rb.AddForce(forceDir * swimForce, ForceMode.Force);
 
-            // 2. Rotation fluide autour de l'axe Z
-            float targetAngle = Mathf.Atan2(moveInput.y, moveInput.x) * Mathf.Rad2Deg + rotationOffset;
-            float smoothAngle = Mathf.LerpAngle(rb.rotation.eulerAngles.z, targetAngle, rotationSpeed * Time.fixedDeltaTime);
-            rb.MoveRotation(Quaternion.Euler(0f, 0f, smoothAngle));
+            // Rotation fluide
+            float targetAngle = Mathf.Atan2(
+                moveInput.y, moveInput.x
+            ) * Mathf.Rad2Deg + rotationOffset;
 
-            // 3. Retourner le sprite quand il nage à gauche
-            if (spriteRenderer != null && Mathf.Abs(moveInput.x) > 0.05f)
+            float smoothAngle = Mathf.LerpAngle(
+                rb.rotation.eulerAngles.z,
+                targetAngle,
+                rotationSpeed * Time.fixedDeltaTime
+            );
+
+            rb.MoveRotation(
+                Quaternion.Euler(0f, 0f, smoothAngle)
+            );
+
+            // Miroir du sprite
+            if (spriteRenderer != null &&
+                Mathf.Abs(moveInput.x) > 0.05f)
+            {
                 spriteRenderer.flipY = moveInput.x < 0f;
+            }
         }
 
-        // 4. Coup de nageoire (impulsion)
+        // Impulsion du Dash
         if (boostQueued)
         {
             Vector3 boostDir = moveInput.sqrMagnitude > 0.01f
-                ? new Vector3(moveInput.x, moveInput.y, 0f).normalized
-                : new Vector3(transform.right.x, transform.right.y, 0f).normalized;
+                ? new Vector3(
+                    moveInput.x, moveInput.y, 0f
+                  ).normalized
+                : new Vector3(
+                    transform.right.x, transform.right.y, 0f
+                  ).normalized;
 
-            rb.AddForce(boostDir * boostImpulse, ForceMode.Impulse);
+            rb.AddForce(
+                boostDir * boostImpulse,
+                ForceMode.Impulse
+            );
+
             boostQueued = false;
         }
 
-        // 5. Plafonner la vitesse de croisière
-        if (rb.linearVelocity.magnitude > maxSpeed && Time.time > nextBoostTime - boostCooldown + 0.25f)
+        // Limitation de la vitesse
+        if (rb.linearVelocity.magnitude > maxSpeed &&
+            Time.time > nextBoostTime - boostCooldown + 0.25f)
         {
-            rb.linearVelocity = Vector3.Lerp(rb.linearVelocity, rb.linearVelocity.normalized * maxSpeed, 5f * Time.fixedDeltaTime);
+            rb.linearVelocity = Vector3.Lerp(
+                rb.linearVelocity,
+                rb.linearVelocity.normalized * maxSpeed,
+                5f * Time.fixedDeltaTime
+            );
         }
     }
 }
